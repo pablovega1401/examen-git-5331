@@ -8,9 +8,9 @@ Lista de páginas web
 2. rutas.html
 3. contacto.html
 
-| Fichero | ¿Para qué sirve? |
-|---| |---|
-| estilos.css | Permite personalizar una página html, aportándole colores o reglas de estilo visuales. |
-| .gitignore | Permite que un repositorio ignore los archivos con cierta extensión (por ejemplo, el gitignore de Python ignorará los archivos .py |
+|Fichero||¿Para qué sirve?|
+|---||---|
+|estilos.css||Permite personalizar una página html, aportándole colores o reglas de estilo visuales.|
+|.gitignore||Permite que un repositorio ignore los archivos con cierta extensión (por ejemplo, el gitignore de Python ignorará los archivos .py|
 
 [Enlace al repositorio](https://github.com/pablovega1401/examen-git-5331)
